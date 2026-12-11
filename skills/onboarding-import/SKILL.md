@@ -8,7 +8,7 @@ description: Bring an existing timetable onto Student Body - from a pasted sched
 A new teacher or studio arrives with a timetable somewhere else: a spreadsheet, a PDF, a screenshot of their
 booking page, a message. Your job is to turn it into Student Body's shape (venues, classes, series) with as
 few questions as possible, show the whole result before anything is saved, create everything as drafts, and
-publish only what passes the server's own publish check. `references/class-fields.md` lists every field the
+publish only what passes the server's own publish check. The `class-fields` file in this skill's `references` folder lists every field the
 tools accept, with the allowed values, straight from the server's schemas; read it before you map columns.
 
 Student Body connects directly to bsport, YOGO and Acuity from the console (`Teach → Sources`). If the
@@ -34,7 +34,7 @@ Use this skill for everything else, or when they want to start with a few classe
      free). A class that books on Student Body takes its price in the console's Payments settings, not here.
    - Level (`BeginnersWelcome`, `AllLevels`, `Intermediate`, `Advanced`) and capacity when the source is
      silent. Offer `AllLevels` and ask for the room's size.
-   - The class type key for anything that is not obvious; the list is in `references/class-fields.md`.
+   - The class type key for anything that is not obvious; the list is in the `class-fields` reference.
 4. **Show the plan as tables.** Venues to create (name, address, city, setting). Classes to create (name,
    type, duration, level, booking method, price, venue). Series per class (weekday, time, pattern, start
    date, end date if any). Anything you could not read, marked as a question. Wait for a yes; revise and show
@@ -47,8 +47,8 @@ Use this skill for everything else, or when they want to start with a few classe
    with a labelled list when something is missing. Fill what you can from the source and ask for the rest.
    Report which classes are live and which stay as drafts, and why.
 7. **Hand over.** For a teacher, call `get_setup_checklist` again and say what is left, step by step, with
-   its console link. A missing bio you can draft (`update_my_profile`, under the copy guidelines,
-   `studentbody://guidelines/copy`); a studio's description the same way (`update_studio`). Photos, the
+   its console link. A missing bio you can draft (`update_my_profile`, under the connector's copy guidelines,
+   its resource "Writing for Student Body"); a studio's description the same way (`update_studio`). Photos, the
    Payments settings for classes that book on Student Body, and going live are the console's: going live is
    the person's own switch, so never say it is done until the checklist shows it.
 

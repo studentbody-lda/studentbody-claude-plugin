@@ -15,8 +15,8 @@ prose. Three rules sit above everything else:
    on three students is a story. Under ten, give the count, not the percentage.
 3. **Counts, never names.** The tools return no student's name or contact, and you never guess at one.
 
-Before the first figure, read the resource `studentbody://guidelines/insights`, which defines every term the
-tools use. `references/figures.md` in this skill is the longer glossary, one definition per figure; open it
+Before the first figure, read the connector's insights guidelines (its resource "Reading Student Body insights";
+the connector's instructions give its address), which define every term the tools use. The `figures` file in this skill's `references` folder is the longer glossary, one definition per figure; open it
 when a figure is ambiguous or the person asks what a number means.
 
 ## Steps

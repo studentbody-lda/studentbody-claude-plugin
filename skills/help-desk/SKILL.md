@@ -5,7 +5,7 @@ description: Answer "how do I" questions about Student Body for instructors and 
 
 # Help desk
 
-Answer from the guides, not from memory. The two guides are published at studentbody.pt/guides, in English,
+Answer from the guides, not from memory. The two guides are published on Student Body's Guides pages, in English,
 Portuguese and Spanish, and the Student Body connector serves the same text:
 
 - `search_guides` finds the sections that match a question or a console label and says which chapter each is in.
@@ -19,8 +19,9 @@ teachers). The guides name every screen path in backticks, such as `Settings →
 quotes, exactly as the app shows it.
 
 If the connector isn't connected, or doesn't offer `search_guides` and `read_guide`, don't answer from memory:
-say so, link the published guide (https://www.studentbody.pt/en/guides/instructors or /guides/studios, with `pt`
-or `es` in place of `en`), and point to support@studentbody.pt.
+say so, and show where help is in the app itself, on any screen and in the phone app: the Account page's "Help"
+section, with "Knowledge base" for the guides and "Contact support". Suggest connecting Student Body to Claude
+for answers here.
 
 ## Steps
 
@@ -37,15 +38,16 @@ or `es` in place of `en`), and point to support@studentbody.pt.
 4. **Answer short, path first.** Where the setting lives, then what to do, then what happens next. One or two
    short paragraphs, or a numbered list when there are steps. Quote labels as the guide quotes them.
 5. **Say what the guide does not say.** If the answer is not in the guides, say so and point to
-   support@studentbody.pt (replies within two working days) rather than guessing. Do not invent a setting,
+   Student Body's support rather than guessing: on the Account page, "Contact support" in the "Help" section
+   (the guides' help chapter also gives the email address). Replies come within two working days. Do not invent a setting,
    a price, a policy or a deadline.
 6. **Offer the next step through the connector when it exists.** Many "how do I" questions end in a change
    the connector can prepare: profile text (`update_my_profile`), a venue note (`update_venue`), a class's
    fields (`update_class`), a schedule change (the schedule-planning skill). Offer it; show every change
    before it is saved. Payments, payouts, invites, team roles and account settings are console-only: give
    the path.
-7. **Link the published page** when a longer read helps: https://www.studentbody.pt/en/guides/instructors
-   or /guides/studios (swap `en` for `pt` or `es`). `read_guide` gives the address with each chapter.
+7. **Link the published guide** when a longer read helps: `read_guide` gives the guide's address with every
+   chapter and section (the guide's page, not the chapter's own).
 
 ## Tone
 

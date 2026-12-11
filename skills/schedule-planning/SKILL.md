@@ -45,9 +45,9 @@ write tool needs `confirmed: true`, which you set only after the person has seen
    For a holiday break, confirm the first and last day off, inclusive, in the person's words ("from the 22nd to
    the 2nd" means both days).
 2. **Read before you plan.** `list_classes`, then `list_series` for each class in scope, then `get_schedule`
-   for the window. For a studio closing, also `list_studio_holidays` (its locations, and the days already
+   for those dates. For a studio closing, also `list_studio_holidays` (its locations, and the days already
    closed). You need the series ids, the existing skipped dates, and the booking count on every
-   session the plan touches. Public holidays in Portugal are in `references/portuguese-holidays.md`; ask
+   session the plan touches. Public holidays in Portugal are in the `portuguese-holidays` file in this skill's `references` folder; ask
    before assuming a holiday closes the studio, and ask which country if the person is not in Portugal.
 3. **Build the plan as one table.** One row per change: the class, the series or session, the date and time,
    what happens (skip, move, add, cancel), how many students are booked, and what students will be told.
