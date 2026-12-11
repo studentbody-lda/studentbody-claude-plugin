@@ -33,8 +33,8 @@ payment details, and has no tools for money, exports or team invites.
 
 The skills send your requests to Claude as usual and read and write your own Student Body data through the
 connector at mcp.studentbody.pt, signed in as you. The plugin stores nothing itself and sends nothing to any
-other service. The guides and field references bundled in the skills are copies of Student Body's public
-documentation. Student Body's privacy policy: https://www.studentbody.pt/en/privacy
+other service. The help desk reads Student Body's published guides through the connector; the field
+references bundled in the skills are copies of Student Body's public documentation. Student Body's privacy policy: https://www.studentbody.pt/en/privacy
 
 ## Support
 

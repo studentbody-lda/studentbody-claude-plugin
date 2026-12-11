@@ -11,7 +11,7 @@ few questions as possible, show the whole result before anything is saved, creat
 publish only what passes the server's own publish check. `references/class-fields.md` lists every field the
 tools accept, with the allowed values, straight from the server's schemas; read it before you map columns.
 
-Student Body connects directly to bsport, YOGO and Acuity from the console (`Settings → Sources`). If the
+Student Body connects directly to bsport, YOGO and Acuity from the console (`Teach → Sources`). If the
 person uses one of those, say so first: a live connection keeps the schedule in sync, which an import cannot.
 Use this skill for everything else, or when they want to start with a few classes by hand.
 
@@ -54,8 +54,9 @@ Use this skill for everything else, or when they want to start with a few classe
 
 ## Mapping rules
 
-- One class, several weekdays: one class, one series per weekday. The same name at two venues: two classes,
-  unless the person says it is one class that moves.
+- One class, several weekdays: one class. The days at the same time are one `create_series` with `daysOfWeek`
+  (a series per day, made together); a day at another time is a call of its own. The same name at two venues: two
+  classes, unless the person says it is one class that moves.
 - A workshop or retreat with a date: `isEvent: true` and a `create_session` for its date, no series.
 - Private lessons or 1:1 slots: `isAppointment: true`; slots are set in the console, not as series. Say so.
 - Descriptions: use the source's text as `shortDescription` if it is one or two sentences; otherwise draft

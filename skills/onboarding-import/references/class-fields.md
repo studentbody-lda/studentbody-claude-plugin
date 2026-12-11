@@ -74,7 +74,7 @@ Catalogue version 0.3.0. Every write also takes `confirmed: true`, set only afte
 | `classId` (required) | string |  |
 | `studio` | string | The studio's handle or id, as `whoami` lists it. |
 | `pattern` (required) | string: `weekly`, `biweekly`, `monthly`, `nth_weekday` | weekly = every week on dayOfWeek; biweekly = every other week; monthly = startDate's day of the month; nth_weekday = the weekOfMonth-th dayOfWeek of every month ("first Saturday", "last Friday"). Dates to skip are added afterwards with skip_series_dates. |
-| `dayOfWeek` (required) | string: `Monday`, `Tuesday`, `Wednesday`, `Thursday`, `Friday`, `Saturday`, `Sunday` |  |
+| `dayOfWeek` | string: `Monday`, `Tuesday`, `Wednesday`, `Thursday`, `Friday`, `Saturday`, `Sunday` | The weekday, for one day. For several, daysOfWeek instead. |
 | `weekOfMonth` | number: `1`, `2`, `3`, `4`, `-1` | nth_weekday only: 1 to 4, or -1 for the last one of the month. |
 | `startTime` (required) | string (pattern `^([0-1][0-9]\|2[0-3]):[0-5][0-9]$`) | HH:mm, 24-hour |
 | `endTime` (required) | string (pattern `^([0-1][0-9]\|2[0-3]):[0-5][0-9]$`) | HH:mm, 24-hour |
@@ -84,6 +84,7 @@ Catalogue version 0.3.0. Every write also takes `confirmed: true`, set only afte
 | `roomId` | string |  |
 | `capacityOverride` | integer |  |
 | `instructorOverrideId` | string | Studio classes: the teacher for this series, if not the class default. |
+| `daysOfWeek` | array: `Monday`, `Tuesday`, `Wednesday`, `Thursday`, `Friday`, `Saturday`, `Sunday` (≤ 7 items) | Several weekdays at once, in place of dayOfWeek (weekly, biweekly or nth_weekday): one series per day, made together; a day that would repeat a series the class runs refuses them all. |
 
 ### `create_session` — Add a one-off session
 
