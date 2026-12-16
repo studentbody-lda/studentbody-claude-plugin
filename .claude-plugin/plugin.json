@@ -1,8 +1,8 @@
 {
   "name": "studentbody",
   "displayName": "Student Body",
-  "version": "1.0.1",
-  "description": "Run your classes on Student Body from Claude: a monthly review of your Insights, schedule changes shown before they are saved, help from the published guides, and importing a timetable as classes and series. Pairs with the Student Body connector.",
+  "version": "1.1.0",
+  "description": "Run your classes on Student Body from Claude: a monthly review of your Insights, schedule changes shown before they are saved, help from the published guides, importing a timetable as classes and series, and class details that help students choose. Pairs with the Student Body connector.",
   "author": {
     "name": "Student Body",
     "url": "https://www.studentbody.pt"

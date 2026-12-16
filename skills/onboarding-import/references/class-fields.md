@@ -40,21 +40,27 @@ Catalogue version 0.3.0. Every write also takes `confirmed: true`, set only afte
 | `durationMinutes` | integer |  |
 | `shortDescription` | string (≤ 400 chars) | One or two sentences students see on cards. |
 | `longDescription` | string (≤ 5000 chars) |  |
-| `whatToExpectDescription` | string (≤ 3000 chars) |  |
+| `whatToExpectDescription` | string (≤ 3000 chars) | Help students choose, What to expect: pace, structure and what students will do. |
 | `experienceLevel` | string: `BeginnersWelcome`, `AllLevels`, `Intermediate`, `Advanced` |  |
 | `energyLevel` | string: `Gentle`, `Moderate`, `High`, `Intense` |  |
 | `contentLanguage` | string: `en`, `pt`, `es` | The language the texts are written in. |
+| `goodFitIf` | array (≤ 8 items) | Help students choose, Fit: who the class is great for, one line each. |
+| `notIdealIf` | array (≤ 8 items) | Help students choose, Fit: who it may not suit, one line each. |
+| `whatsChallenging` | string (≤ 2000 chars) | Help students choose, Challenge and support: what is hard about the class. |
+| `supportProvided` | string (≤ 2000 chars) | Help students choose, Challenge and support: the help on offer (options, props, cues). |
+| `selfAssessment` | string (≤ 2000 chars) | Help students choose, Fit: a question a student can ask themselves to know if they are ready. |
+| `bodyFocus` | array (≤ 12 items) | Help students choose, What to expect: the parts of the body the class works. Use these words, in English as written, which the app translates and students filter by: Full body, Core, Upper body, Lower body, Hips, Hamstrings, Shoulders, Back, Glutes, Spine, Chest, Arms, Neck. A word outside the list shows as written, untranslated, and matches no filter. |
+| `atmosphere` | array (≤ 12 items) | Help students choose, Feel: the atmosphere of the room. Use these words, in English as written, which the app translates and students filter by: Grounding, Supportive, Lively, Focused, Quiet, Communal, Intimate, Playful, Serious, Mindful, Energetic, Restorative, Welcoming, Challenging, Meditative, Calm, Unhurried, Light, Relaxed, Flowing, Controlled, Determined, Intense, Elegant. A word outside the list shows as written, untranslated, and matches no filter. |
+| `feelingStatesPrimary` | array (≤ 2 items) | Help students choose, Feel: how students feel after the class, at most two. Use these words, in English as written, which the app translates and students filter by: Grounded, Energized, Stretched, Calm, Open, Centered, Strong, Refreshed, Mobile, Restored, Clear-headed, Confident. A word outside the list shows as written, untranslated, and matches no filter. |
+| `subtypes` | array (≤ 6 items) | The style within the class type, in the teacher's own words (Vinyasa, Reformer, Hatha). |
+| `focuses` | array (≤ 12 items) | What the class works on. Use these words, in English as written, which the app translates and students filter by: Strength, Flexibility, Balance, Breath, Mobility, Endurance, Coordination, Core, Posture, Alignment, Mindfulness, Recovery, Toning, Definition, Low impact, Cardio, Control, Stability, Long lines, Relaxation, Stillness. A word outside the list shows as written, untranslated, and matches no filter. |
+| `musicStyle` | string (≤ 200 chars) | A short music style, shown on the phone's class page. The editor's Music group counts musicTags, playlistUrl and musicDetails. |
+| `musicTags` | array (≤ 12 items) | Help students choose, Music: the music in the class. Use these words, in English as written, which the app translates and students filter by: Ambient, Electronic, Instrumental, Classical, World, Lo-fi, Acoustic, Live, Curated playlist, None / silent. "None / silent" is an answer: some students look for silence. A word outside the list shows as written, untranslated, and matches no filter. |
+| `musicDetails` | string (≤ 500 chars) | Help students choose, Music: a line about the music in the teacher's words ("a live gong at the end"). |
+| `playlistUrl` | string | Help students choose, Music: a link to the class playlist. |
+| `classFlow` | array (≤ 12 items) | Help students choose, Class flow: the class in steps, one caption each, in order ("Arrive and breathe", "Sun salutations"). Replaces the steps; an empty list removes them. Photos for the steps are added in the console, and a class whose steps already hold a photo refuses new steps here. |
 | `instructionLanguages` | array (≤ 10 items) | Languages the class is taught in, as names ("Portuguese"). |
-| `goodFitIf` | array (≤ 8 items) |  |
-| `notIdealIf` | array (≤ 8 items) |  |
 | `whatToBring` | array (≤ 12 items) |  |
-| `whatsChallenging` | string (≤ 2000 chars) |  |
-| `supportProvided` | string (≤ 2000 chars) |  |
-| `selfAssessment` | string (≤ 2000 chars) |  |
-| `bodyFocus` | array (≤ 12 items) |  |
-| `atmosphere` | array (≤ 12 items) |  |
-| `musicStyle` | string (≤ 200 chars) |  |
-| `playlistUrl` | string |  |
 | `cancellationPolicy` | string (≤ 2000 chars) |  |
 | `cancelCutoffHours` | integer |  |
 | `defaultLocationId` | string | A venue id from list_my_venues. |
@@ -65,7 +71,7 @@ Catalogue version 0.3.0. Every write also takes `confirmed: true`, set only afte
 | `bookingContact` | string (≤ 500 chars) | The link or contact when bookingMethod is link or contact. |
 | `isEvent` | boolean |  |
 | `isAppointment` | boolean |  |
-| `format` | object | Practical details, saved as classFormatAttributes. |
+| `format` | object | Practical details and the Help students choose Attributes, saved as classFormatAttributes. Set only what the person says is true. |
 
 ### `create_series` — Create a recurring series
 
@@ -118,21 +124,27 @@ Catalogue version 0.3.0. Every write also takes `confirmed: true`, set only afte
 | `durationMinutes` | integer |  |
 | `shortDescription` | string (≤ 400 chars) | One or two sentences students see on cards. |
 | `longDescription` | string (≤ 5000 chars) |  |
-| `whatToExpectDescription` | string (≤ 3000 chars) |  |
+| `whatToExpectDescription` | string (≤ 3000 chars) | Help students choose, What to expect: pace, structure and what students will do. |
 | `experienceLevel` | string: `BeginnersWelcome`, `AllLevels`, `Intermediate`, `Advanced` |  |
 | `energyLevel` | string: `Gentle`, `Moderate`, `High`, `Intense` |  |
 | `contentLanguage` | string: `en`, `pt`, `es` | The language the texts are written in. |
+| `goodFitIf` | array (≤ 8 items) | Help students choose, Fit: who the class is great for, one line each. |
+| `notIdealIf` | array (≤ 8 items) | Help students choose, Fit: who it may not suit, one line each. |
+| `whatsChallenging` | string (≤ 2000 chars) | Help students choose, Challenge and support: what is hard about the class. |
+| `supportProvided` | string (≤ 2000 chars) | Help students choose, Challenge and support: the help on offer (options, props, cues). |
+| `selfAssessment` | string (≤ 2000 chars) | Help students choose, Fit: a question a student can ask themselves to know if they are ready. |
+| `bodyFocus` | array (≤ 12 items) | Help students choose, What to expect: the parts of the body the class works. Use these words, in English as written, which the app translates and students filter by: Full body, Core, Upper body, Lower body, Hips, Hamstrings, Shoulders, Back, Glutes, Spine, Chest, Arms, Neck. A word outside the list shows as written, untranslated, and matches no filter. |
+| `atmosphere` | array (≤ 12 items) | Help students choose, Feel: the atmosphere of the room. Use these words, in English as written, which the app translates and students filter by: Grounding, Supportive, Lively, Focused, Quiet, Communal, Intimate, Playful, Serious, Mindful, Energetic, Restorative, Welcoming, Challenging, Meditative, Calm, Unhurried, Light, Relaxed, Flowing, Controlled, Determined, Intense, Elegant. A word outside the list shows as written, untranslated, and matches no filter. |
+| `feelingStatesPrimary` | array (≤ 2 items) | Help students choose, Feel: how students feel after the class, at most two. Use these words, in English as written, which the app translates and students filter by: Grounded, Energized, Stretched, Calm, Open, Centered, Strong, Refreshed, Mobile, Restored, Clear-headed, Confident. A word outside the list shows as written, untranslated, and matches no filter. |
+| `subtypes` | array (≤ 6 items) | The style within the class type, in the teacher's own words (Vinyasa, Reformer, Hatha). |
+| `focuses` | array (≤ 12 items) | What the class works on. Use these words, in English as written, which the app translates and students filter by: Strength, Flexibility, Balance, Breath, Mobility, Endurance, Coordination, Core, Posture, Alignment, Mindfulness, Recovery, Toning, Definition, Low impact, Cardio, Control, Stability, Long lines, Relaxation, Stillness. A word outside the list shows as written, untranslated, and matches no filter. |
+| `musicStyle` | string (≤ 200 chars) | A short music style, shown on the phone's class page. The editor's Music group counts musicTags, playlistUrl and musicDetails. |
+| `musicTags` | array (≤ 12 items) | Help students choose, Music: the music in the class. Use these words, in English as written, which the app translates and students filter by: Ambient, Electronic, Instrumental, Classical, World, Lo-fi, Acoustic, Live, Curated playlist, None / silent. "None / silent" is an answer: some students look for silence. A word outside the list shows as written, untranslated, and matches no filter. |
+| `musicDetails` | string (≤ 500 chars) | Help students choose, Music: a line about the music in the teacher's words ("a live gong at the end"). |
+| `playlistUrl` | string | Help students choose, Music: a link to the class playlist. |
+| `classFlow` | array (≤ 12 items) | Help students choose, Class flow: the class in steps, one caption each, in order ("Arrive and breathe", "Sun salutations"). Replaces the steps; an empty list removes them. Photos for the steps are added in the console, and a class whose steps already hold a photo refuses new steps here. |
 | `instructionLanguages` | array (≤ 10 items) | Languages the class is taught in, as names ("Portuguese"). |
-| `goodFitIf` | array (≤ 8 items) |  |
-| `notIdealIf` | array (≤ 8 items) |  |
 | `whatToBring` | array (≤ 12 items) |  |
-| `whatsChallenging` | string (≤ 2000 chars) |  |
-| `supportProvided` | string (≤ 2000 chars) |  |
-| `selfAssessment` | string (≤ 2000 chars) |  |
-| `bodyFocus` | array (≤ 12 items) |  |
-| `atmosphere` | array (≤ 12 items) |  |
-| `musicStyle` | string (≤ 200 chars) |  |
-| `playlistUrl` | string |  |
 | `cancellationPolicy` | string (≤ 2000 chars) |  |
 | `cancelCutoffHours` | integer |  |
 | `defaultLocationId` | string | A venue id from list_my_venues. |
@@ -143,4 +155,4 @@ Catalogue version 0.3.0. Every write also takes `confirmed: true`, set only afte
 | `bookingContact` | string (≤ 500 chars) | The link or contact when bookingMethod is link or contact. |
 | `isEvent` | boolean |  |
 | `isAppointment` | boolean |  |
-| `format` | object | Practical details, saved as classFormatAttributes. |
+| `format` | object | Practical details and the Help students choose Attributes, saved as classFormatAttributes. Set only what the person says is true. |
